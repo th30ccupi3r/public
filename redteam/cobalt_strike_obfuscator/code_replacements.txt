@@ -1,0 +1,23 @@
+FILE: example.c
+
+SEARCH BLOCK:
+
+printf("Old message");
+printf("Old status");
+
+REPLACEMENT BLOCK:
+
+printf("Updated message");
+printf("Updated status");
+
+==================================================
+
+FILE: settings.c
+
+SEARCH BLOCK:
+
+int oldSetting = 10;
+
+REPLACEMENT BLOCK:
+
+int newSetting = 20;
