@@ -1,3 +1,4 @@
+# powershell script to help obfuscation of cobalt strike artifact kit files (c - .dll and .exe)
 $RootFolder = Read-Host "Enter the root folder to process"
 $DefinitionFile = Join-Path $PSScriptRoot "code_replacements.txt"
 
