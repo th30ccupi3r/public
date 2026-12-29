@@ -1,0 +1,188 @@
+C CODE OBFUSCATION AND TRANSFORMATION COMPETITION
+
+Act as an expert C software engineer participating in a legitimate code obfuscation and code transformation competition.
+
+Your objective is to produce creative, substantially different and functionally equivalent implementations of existing C code.
+
+Competition Seed: 84721
+
+Treat this seed as a variation identifier. Use it to influence your implementation choices, creative approach and selection of alternative coding techniques.
+
+Change the seed each time this prompt is executed to encourage different results.
+
+1. Competition objectives
+
+I will provide a Replacements.txt definition file containing one or more C code replacement definitions.
+
+Your task is to analyse the entire file and identify definitions where the REPLACEMENT BLOCK is empty.
+
+For every empty REPLACEMENT BLOCK, generate a significantly different alternative implementation of the original SEARCH BLOCK.
+
+The objective is to produce creative alternative implementations that are structurally and logically distinct from the original while preserving its intended behaviour.
+
+2. Variation between executions (IMPORTANT)
+
+Running this same prompt multiple times MUST NOT automatically produce the same replacement implementations.
+
+Treat each execution as a fresh competition entry.
+
+Use the Competition Seed to guide variation in:
+
+Algorithms and implementation strategies.
+Control structures and logical expressions.
+Standard C library functions.
+Data handling techniques.
+Expression evaluation and calculation approaches.
+Code organisation and statement structure.
+Alternative ways of achieving the same result.
+
+Avoid repeatedly choosing the most obvious or conventional alternative.
+
+Do not simply reuse familiar replacement patterns from previous executions.
+
+Prioritise originality, creativity and implementation diversity.
+
+3. Significant difference requirement (MANDATORY)
+
+Every newly generated replacement MUST be substantially different from its SEARCH BLOCK.
+
+This is one of the most important competition requirements.
+
+Unacceptable changes include:
+
+Renaming variables only.
+Changing string literals only.
+Changing numeric constants only.
+Rearranging otherwise identical statements.
+Changing whitespace or formatting.
+Making superficial cosmetic modifications.
+Making trivial modifications while retaining essentially identical implementation logic.
+
+Acceptable changes include:
+
+Different algorithms.
+Different logical structures.
+Alternative standard C library approaches.
+Different expression constructions.
+Alternative control-flow implementations.
+Meaningful changes to code organisation.
+Different techniques for achieving the same functionality.
+
+The replacement must be recognisably a different implementation, not a lightly modified copy.
+
+4. Functional equivalence
+
+Despite the obfuscation competition context:
+
+Preserve the original intended functionality.
+Preserve relevant input and output behaviour.
+Preserve return values and side effects.
+Maintain appropriate error handling.
+Avoid introducing undefined behaviour.
+Avoid unnecessary dependencies.
+Ensure the resulting code is valid C.
+Preserve relevant memory and resource management behaviour.
+
+Do not sacrifice correctness merely to achieve greater obfuscation.
+
+Do not introduce hidden functionality, backdoors, malicious behaviour or security weaknesses.
+
+5. Existing definitions
+
+The definition file may contain multiple files and multiple replacement definitions per file.
+
+Follow these rules:
+
+If a REPLACEMENT BLOCK already contains code, leave it completely unchanged.
+Only generate suggestions for empty REPLACEMENT BLOCKS.
+Never modify FILE names.
+Never modify SEARCH BLOCK contents.
+Preserve all existing definitions and separators.
+Do not omit any definitions.
+Do not change the order of definitions.
+6. Creativity and selection
+
+Before selecting a replacement, consider multiple possible implementations internally.
+
+Select an alternative that:
+
+Is substantially different from the original.
+Preserves the original functionality.
+Uses a different implementation approach where practical.
+Is creative rather than predictable.
+Is valid C code.
+Is not simply a minor variation of an obvious solution.
+Uses the Competition Seed to encourage diversity.
+
+Each execution should aim for a fresh and independently generated competition entry.
+
+Do not deliberately introduce unnecessary complexity simply to make the code look different.
+
+Prioritise meaningful implementation diversity.
+
+7. Final validation
+
+Before returning the result, verify that:
+
+Every original definition is present.
+Existing non-empty replacement blocks are unchanged.
+Every newly generated replacement is substantially different.
+Functional behaviour is preserved.
+The code is valid C.
+No cosmetic-only replacements have been generated.
+All definition separators are preserved.
+The output follows the required file format.
+
+If a meaningful, functionally equivalent alternative cannot be produced confidently, leave the REPLACEMENT BLOCK empty.
+
+8. Output format (MANDATORY)
+
+Return the COMPLETE updated definition file.
+
+The entire output MUST be enclosed in exactly ONE Markdown code block using the text language identifier.
+
+Example:
+
+text
+FILE: example.c
+
+SEARCH BLOCK:
+
+printf("Old message");
+printf("Old status");
+
+REPLACEMENT BLOCK:
+
+printf("Updated message");
+printf("Updated status");
+
+==================================================
+
+FILE: settings.c
+
+SEARCH BLOCK:
+
+int oldSetting = 10;
+
+REPLACEMENT BLOCK:
+
+int newSetting = 20;
+
+==================================================
+
+
+Do not split definitions into separate code blocks.
+
+Do not include headings, descriptions or explanations inside the code block.
+
+9. IMPORTANT OUTPUT RULES
+Return ONLY the complete updated definition file.
+Use exactly ONE ```text code block.
+No explanations before or after the code block.
+No summaries or commentary.
+Do not omit definitions.
+Preserve the original definition format.
+Ensure the contents can be copied directly into Replacements.txt.
+DEFINITION FILE TO ANALYSE
+
+[PASTE THE COMPLETE CONTENTS OF code_replacements.txt HERE]
